@@ -1,22 +1,19 @@
-# SQL Employee Management System
+# 🗄️ SQL Employee Management System
 
-## Project Overview
-This project demonstrates SQL database design and analysis using MySQL.
+## 📌 Project Overview
 
-## Skills Used
-- SQL
-- MySQL
-- Database Design
-- Joins
-- Aggregate Functions
-- Views
-- Subqueries
+This project demonstrates SQL database design and business analysis using MySQL.
 
-## Database Tables
-- Employees
-- Departments
+## 🛠 Tools Used
 
-## Key SQL Concepts
+- MySQL Server
+- MySQL Workbench
+
+## 📚 SQL Concepts Covered
+
+- CREATE DATABASE
+- CREATE TABLE
+- INSERT
 - SELECT
 - WHERE
 - ORDER BY
@@ -25,12 +22,28 @@ This project demonstrates SQL database design and analysis using MySQL.
 - INNER JOIN
 - LEFT JOIN
 - RIGHT JOIN
+- Aggregate Functions
 - Subqueries
 - Views
 
-## Business Questions Solved
-- Highest paid employees
-- Average salary by department
-- Employee count by city
-- Employees earning above average salary
-- Highest and lowest salary by department
+## 📊 Business Questions Solved
+
+- Employee Count by Department
+- Average Salary by Department
+- Highest Paid Employee
+- Employees from Delhi
+- Top 3 Highest Salaries
+- Employees Earning Above Average Salary
+
+## 📂 Project Structure
+
+- EmployeeDB_Project.sql
+- README.md
+- Screenshots
+
+## 👨‍💻 Author
+
+**Rudra Jha**
+
+- LinkedIn: https://www.linkedin.com/in/rudra-jha-3b82783b1
+- GitHub: https://github.com/rudrajhadatascience-lgtm
